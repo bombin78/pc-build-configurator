@@ -1,10 +1,11 @@
 import { Button } from "@/components/ui/button";
 import { HomeIllustration } from "@/components/home-illustration";
+import { HomeSteps } from "@/components/home-steps";
 import Link from "next/link";
 
 export default function Home() {
   return (
-    <main className="flex w-full flex-1 items-center px-4 py-10 sm:px-6 lg:py-16">
+    <main className="flex w-full flex-1 flex-col gap-10 px-4 py-10 sm:px-6">
       <div className="grid w-full items-center gap-10 lg:grid-cols-[1fr_1.3fr] lg:gap-16">
         <div className="flex flex-col items-center text-center lg:items-start lg:text-left">
           <h1 className="scroll-m-20 text-4xl font-extrabold tracking-tight text-balance lg:text-5xl min-[75rem]:text-6xl">
@@ -21,6 +22,7 @@ export default function Home() {
         </div>
         <HomeIllustration className="mx-auto max-w-md lg:max-w-none"/>
       </div>
+      <HomeSteps/>
     </main>
   );
 }
