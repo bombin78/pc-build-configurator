@@ -14,18 +14,19 @@ export function ComponentCard({
     onClick
 }: Props) {
     return (
-        <Card size="sm" className="transition-shadow hover:ring-primary/50">
+        <Card size="sm" className="transition-shadow hover:ring-foreground/25">
             <CardHeader className="min-h-0 flex-1 pb-2">
                 <CardTitle className="text-base font-medium leading-tight">{name}</CardTitle>
                 <CardDescription className="text-base font-bold text-foreground tabular-nums">
                     { new Intl.NumberFormat('ru-RU').format(price) }
                 </CardDescription>
             </CardHeader>
-            <CardFooter>
+            {/* Кнопка занимает всю плашку. Рамка фокуса — внутрь (ring-inset):
+                снаружи её обрезал бы overflow-hidden у Card */}
+            <CardFooter className="p-0">
                 <Button
-                    variant="outline"
-                    size="sm"
-                    className="w-full gap-1.5"
+                    variant="ghost"
+                    className="h-11 w-full rounded-t-none rounded-b-xl border-0 text-foreground/60 hover:bg-foreground/5 hover:text-foreground/80 focus-visible:ring-inset active:not-aria-[haspopup]:translate-y-0 dark:hover:bg-foreground/5"
                     onClick={onClick}
                 >
                     <Plus className="h-4 w-4"/>
