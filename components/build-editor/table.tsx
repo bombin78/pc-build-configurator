@@ -104,8 +104,7 @@ export const TableParts = memo(function TableParts({
                 <Table className="[&_td:first-child]:pl-4 [&_td:last-child]:pr-4 [&_th:first-child]:pl-4 [&_th:last-child]:pr-4">
                     <TableHeader>
                         <TableRow>
-                            <TableHead className='w-[100px]'>Компонент</TableHead>
-                            <TableHead>Тип</TableHead>
+                            <TableHead>Компонент</TableHead>
                             <TableHead>Модель</TableHead>
                             <TableHead>Цена</TableHead>
                             <TableHead className='text-right'>Действия</TableHead>
@@ -120,16 +119,14 @@ export const TableParts = memo(function TableParts({
                                 return (
                                     <TableRow key={category.id} className='my-2'>
                                         <TableCell>
-                                            <div className="flex items-center">
-                                                <Icon className="h-5 w-5 mr-1 stroke-primary"/>
-                                            </div>
-                                        </TableCell>
-                                        <TableCell className='font-bold'>
-                                            {category.name}
+                                            <div className="flex items-center gap-2 font-bold">
+                                                <Icon className="h-5 w-5 shrink-0 stroke-primary"/>
+                                                {category.name}
                                                 <InfoTooltip>
                                                     {category.id}
                                                 </InfoTooltip>
-                                            </TableCell>
+                                            </div>
+                                        </TableCell>
                                         <TableCell>{selected?.name ?? '-'}</TableCell>
                                         <TableCell className="tabular-nums">{selected ? formatPrice(selected.price) : '-'}</TableCell>
                                         <TableCell className='text-right'>
@@ -142,7 +139,7 @@ export const TableParts = memo(function TableParts({
                     </TableBody>
                     <TableFooter>
                         <TableRow>
-                            <TableCell colSpan={5}>
+                            <TableCell colSpan={4}>
                                 <div className="flex items-baseline justify-between gap-4">
                                     <p className="font-medium">Цена сборки:</p>
                                     <p className="text-2xl font-extrabold tracking-tight tabular-nums">

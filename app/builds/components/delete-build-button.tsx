@@ -39,7 +39,12 @@ export function DeleteBuildButton({
     return (
         <Dialog>
             <DialogTrigger asChild>
-                <Button type="button" variant="destructive" size="sm">
+                <Button
+                    type="button"
+                    variant="outline"
+                    size="sm"
+                    className="text-destructive/75 hover:border-destructive/40 hover:bg-background hover:text-destructive aria-expanded:bg-background aria-expanded:text-destructive dark:hover:border-destructive/50"
+                >
                     Удалить
                 </Button>
             </DialogTrigger>

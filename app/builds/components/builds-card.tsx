@@ -30,7 +30,7 @@ export function BuildCard({
     children
 }: Props) {
     return (
-        <Card className="flex flex-col transition-shadow hover:ring-primary/50">
+        <Card className="flex flex-col transition-shadow hover:ring-foreground/25">
             <CardHeader>
                 <CardTitle className="min-w-0 text-xl font-extrabold tracking-tight wrap-break-word">
                     {build.name}
